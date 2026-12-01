@@ -1,0 +1,761 @@
+"GEOGRAPHY_CODE","GEOGRAPHY_NAME","DATE_NAME","VARIABLE_NAME","MEASURES_NAME","OBS_VALUE"
+"E06000005","Darlington","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.3
+"E06000005","Darlington","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",23900
+"E06000047","County Durham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.0
+"E06000047","County Durham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",103700
+"E06000001","Hartlepool","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",58.8
+"E06000001","Hartlepool","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",17300
+"E06000002","Middlesbrough","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",59.6
+"E06000002","Middlesbrough","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26700
+"E06000057","Northumberland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.3
+"E06000057","Northumberland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",68000
+"E06000003","Redcar and Cleveland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.5
+"E06000003","Redcar and Cleveland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",27600
+"E06000004","Stockton-on-Tees","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.7
+"E06000004","Stockton-on-Tees","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",41800
+"E08000037","Gateshead","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.9
+"E08000037","Gateshead","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",42200
+"E08000021","Newcastle upon Tyne","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",64.5
+"E08000021","Newcastle upon Tyne","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",62800
+"E08000022","North Tyneside","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.0
+"E08000022","North Tyneside","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",46200
+"E08000023","South Tyneside","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.0
+"E08000023","South Tyneside","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",31000
+"E08000024","Sunderland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.7
+"E08000024","Sunderland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",57000
+"E06000008","Blackburn with Darwen","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",57.4
+"E06000008","Blackburn with Darwen","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26100
+"E06000009","Blackpool","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.7
+"E06000009","Blackpool","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",29000
+"E06000049","Cheshire East","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.4
+"E06000049","Cheshire East","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",82100
+"E06000050","Cheshire West and Chester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.0
+"E06000050","Cheshire West and Chester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",65200
+"E06000006","Halton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.0
+"E06000006","Halton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",27700
+"E06000007","Warrington","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.2
+"E06000007","Warrington","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",48800
+"E07000026","Allerdale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.8
+"E07000026","Allerdale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21600
+"E07000027","Barrow-in-Furness","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.2
+"E07000027","Barrow-in-Furness","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",14900
+"E07000028","Carlisle","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.1
+"E07000028","Carlisle","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",25100
+"E07000029","Copeland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.9
+"E07000029","Copeland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",14100
+"E07000030","Eden","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",82.5
+"E07000030","Eden","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",12700
+"E07000031","South Lakeland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",81.2
+"E07000031","South Lakeland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",23000
+"E08000001","Bolton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.4
+"E08000001","Bolton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",56900
+"E08000002","Bury","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.2
+"E08000002","Bury","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",40500
+"E08000003","Manchester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",59.8
+"E08000003","Manchester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",109600
+"E08000004","Oldham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",60.0
+"E08000004","Oldham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",42900
+"E08000005","Rochdale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",59.2
+"E08000005","Rochdale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",40600
+"E08000006","Salford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",64.6
+"E08000006","Salford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",50800
+"E08000007","Stockport","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.9
+"E08000007","Stockport","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",65200
+"E08000008","Tameside","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.4
+"E08000008","Tameside","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",47600
+"E08000009","Trafford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.5
+"E08000009","Trafford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",55100
+"E08000010","Wigan","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.1
+"E08000010","Wigan","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",73500
+"E07000117","Burnley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.0
+"E07000117","Burnley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19100
+"E07000118","Chorley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",78.1
+"E07000118","Chorley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",27900
+"E07000119","Fylde","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.7
+"E07000119","Fylde","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",15700
+"E07000120","Hyndburn","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.1
+"E07000120","Hyndburn","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",16800
+"E07000121","Lancaster","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.4
+"E07000121","Lancaster","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",30300
+"E07000122","Pendle","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.5
+"E07000122","Pendle","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",18500
+"E07000123","Preston","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",64.4
+"E07000123","Preston","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",29600
+"E07000124","Ribble Valley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",83.9
+"E07000124","Ribble Valley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",14900
+"E07000125","Rossendale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.2
+"E07000125","Rossendale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",15200
+"E07000126","South Ribble","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",81.8
+"E07000126","South Ribble","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",29100
+"E07000127","West Lancashire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.0
+"E07000127","West Lancashire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26500
+"E07000128","Wyre","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.8
+"E07000128","Wyre","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",22400
+"E08000011","Knowsley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.4
+"E08000011","Knowsley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",32100
+"E08000012","Liverpool","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",59.1
+"E08000012","Liverpool","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",96800
+"E08000014","Sefton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.1
+"E08000014","Sefton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",57300
+"E08000013","St. Helens","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.4
+"E08000013","St. Helens","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",37900
+"E08000015","Wirral","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.8
+"E08000015","Wirral","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",66600
+"E06000011","East Riding of Yorkshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.6
+"E06000011","East Riding of Yorkshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",72700
+"E06000010","Kingston upon Hull, City of","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",61.5
+"E06000010","Kingston upon Hull, City of","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",51000
+"E06000012","North East Lincolnshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.0
+"E06000012","North East Lincolnshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",32600
+"E06000013","North Lincolnshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.2
+"E06000013","North Lincolnshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",32800
+"E06000014","York","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.5
+"E06000014","York","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",49800
+"E07000163","Craven","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.6
+"E07000163","Craven","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",12300
+"E07000164","Hambleton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",91.1
+"E07000164","Hambleton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24300
+"E07000165","Harrogate","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",79.0
+"E07000165","Harrogate","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",35900
+"E07000166","Richmondshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.1
+"E07000166","Richmondshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",10300
+"E07000167","Ryedale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",78.2
+"E07000167","Ryedale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",12300
+"E07000168","Scarborough","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.1
+"E07000168","Scarborough","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",23600
+"E07000169","Selby","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",80.8
+"E07000169","Selby","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21600
+"E08000016","Barnsley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.7
+"E08000016","Barnsley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",52500
+"E08000017","Doncaster","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",64.9
+"E08000017","Doncaster","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",61700
+"E08000018","Rotherham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",61.7
+"E08000018","Rotherham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",49300
+"E08000019","Sheffield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.4
+"E08000019","Sheffield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",120300
+"E08000032","Bradford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",59.4
+"E08000032","Bradford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",97800
+"E08000033","Calderdale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.2
+"E08000033","Calderdale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",48300
+"E08000034","Kirklees","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",62.2
+"E08000034","Kirklees","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",83000
+"E08000035","Leeds","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.1
+"E08000035","Leeds","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",180100
+"E08000036","Wakefield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.1
+"E08000036","Wakefield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",69500
+"E06000015","Derby","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.3
+"E06000015","Derby","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",54000
+"E06000016","Leicester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",56.4
+"E06000016","Leicester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",64100
+"E06000018","Nottingham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",60.0
+"E06000018","Nottingham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",63800
+"E06000017","Rutland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.5
+"E06000017","Rutland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",7300
+"E07000032","Amber Valley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.6
+"E07000032","Amber Valley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",30000
+"E07000033","Bolsover","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.8
+"E07000033","Bolsover","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",16400
+"E07000034","Chesterfield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.9
+"E07000034","Chesterfield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21900
+"E07000035","Derbyshire Dales","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",84.4
+"E07000035","Derbyshire Dales","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",17000
+"E07000036","Erewash","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",84.2
+"E07000036","Erewash","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",29200
+"E07000037","High Peak","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.0
+"E07000037","High Peak","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",23300
+"E07000038","North East Derbyshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.4
+"E07000038","North East Derbyshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",22900
+"E07000039","South Derbyshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.5
+"E07000039","South Derbyshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",20600
+"E07000129","Blaby","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",81.8
+"E07000129","Blaby","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26400
+"E07000130","Charnwood","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",64.7
+"E07000130","Charnwood","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",36600
+"E07000131","Harborough","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.4
+"E07000131","Harborough","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21800
+"E07000132","Hinckley and Bosworth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",79.4
+"E07000132","Hinckley and Bosworth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26600
+"E07000133","Melton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.2
+"E07000133","Melton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",11900
+"E07000134","North West Leicestershire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.8
+"E07000134","North West Leicestershire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21000
+"E07000135","Oadby and Wigston","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.4
+"E07000135","Oadby and Wigston","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",12300
+"E07000136","Boston","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.3
+"E07000136","Boston","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",13700
+"E07000137","East Lindsey","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",60.9
+"E07000137","East Lindsey","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",22500
+"E07000138","Lincoln","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",61.6
+"E07000138","Lincoln","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",20500
+"E07000139","North Kesteven","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.5
+"E07000139","North Kesteven","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24900
+"E07000140","South Holland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.0
+"E07000140","South Holland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",17600
+"E07000141","South Kesteven","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.7
+"E07000141","South Kesteven","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",30200
+"E07000142","West Lindsey","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.9
+"E07000142","West Lindsey","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21700
+"E07000150","Corby","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",64.3
+"E07000150","Corby","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",13200
+"E07000151","Daventry","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",78.2
+"E07000151","Daventry","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",18600
+"E07000152","East Northamptonshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.2
+"E07000152","East Northamptonshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19700
+"E07000153","Kettering","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",84.5
+"E07000153","Kettering","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24200
+"E07000154","Northampton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.0
+"E07000154","Northampton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",53400
+"E07000155","South Northamptonshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.6
+"E07000155","South Northamptonshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19600
+"E07000156","Wellingborough","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.8
+"E07000156","Wellingborough","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",17300
+"E07000170","Ashfield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.9
+"E07000170","Ashfield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26700
+"E07000171","Bassetlaw","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",62.0
+"E07000171","Bassetlaw","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21800
+"E07000172","Broxtowe","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",78.7
+"E07000172","Broxtowe","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26800
+"E07000173","Gedling","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.3
+"E07000173","Gedling","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",28000
+"E07000174","Mansfield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.3
+"E07000174","Mansfield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",23200
+"E07000175","Newark and Sherwood","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",60.3
+"E07000175","Newark and Sherwood","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",22800
+"E07000176","Rushcliffe","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.7
+"E07000176","Rushcliffe","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",27200
+"E06000019","Herefordshire, County of","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.1
+"E06000019","Herefordshire, County of","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",39400
+"E06000051","Shropshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.7
+"E06000051","Shropshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",70300
+"E06000021","Stoke-on-Trent","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",62.8
+"E06000021","Stoke-on-Trent","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",48400
+"E06000020","Telford and Wrekin","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.5
+"E06000020","Telford and Wrekin","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",37800
+"E07000192","Cannock Chase","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.8
+"E07000192","Cannock Chase","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21500
+"E07000193","East Staffordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",81.2
+"E07000193","East Staffordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",28700
+"E07000194","Lichfield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.5
+"E07000194","Lichfield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21400
+"E07000195","Newcastle-under-Lyme","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.1
+"E07000195","Newcastle-under-Lyme","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",29800
+"E07000196","South Staffordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.6
+"E07000196","South Staffordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",23500
+"E07000197","Stafford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.9
+"E07000197","Stafford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",29400
+"E07000198","Staffordshire Moorlands","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.5
+"E07000198","Staffordshire Moorlands","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",22500
+"E07000199","Tamworth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.9
+"E07000199","Tamworth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",17500
+"E07000218","North Warwickshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.7
+"E07000218","North Warwickshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",15700
+"E07000219","Nuneaton and Bedworth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",49.7
+"E07000219","Nuneaton and Bedworth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19000
+"E07000220","Rugby","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",81.2
+"E07000220","Rugby","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24600
+"E07000221","Stratford-on-Avon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.9
+"E07000221","Stratford-on-Avon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",27700
+"E07000222","Warwick","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.7
+"E07000222","Warwick","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",32800
+"E08000025","Birmingham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",53.2
+"E08000025","Birmingham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",192200
+"E08000026","Coventry","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",59.7
+"E08000026","Coventry","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",66900
+"E08000027","Dudley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",61.3
+"E08000027","Dudley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",60000
+"E08000028","Sandwell","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",58.1
+"E08000028","Sandwell","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",57000
+"E08000029","Solihull","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.8
+"E08000029","Solihull","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",44700
+"E08000030","Walsall","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",58.2
+"E08000030","Walsall","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",49100
+"E08000031","Wolverhampton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",58.8
+"E08000031","Wolverhampton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",46700
+"E07000234","Bromsgrove","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.6
+"E07000234","Bromsgrove","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21600
+"E07000235","Malvern Hills","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",59.3
+"E07000235","Malvern Hills","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",12100
+"E07000236","Redditch","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",64.3
+"E07000236","Redditch","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",17400
+"E07000237","Worcester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.5
+"E07000237","Worcester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",25700
+"E07000238","Wychavon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.6
+"E07000238","Wychavon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",30000
+"E07000239","Wyre Forest","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.9
+"E07000239","Wyre Forest","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",22300
+"E06000055","Bedford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.1
+"E06000055","Bedford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",35700
+"E06000056","Central Bedfordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.2
+"E06000056","Central Bedfordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",63200
+"E06000032","Luton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",59.7
+"E06000032","Luton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",40700
+"E06000031","Peterborough","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.3
+"E06000031","Peterborough","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",44400
+"E06000033","Southend-on-Sea","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.9
+"E06000033","Southend-on-Sea","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",40200
+"E06000034","Thurrock","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",64.7
+"E06000034","Thurrock","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",34900
+"E07000008","Cambridge","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.3
+"E07000008","Cambridge","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",29900
+"E07000009","East Cambridgeshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.1
+"E07000009","East Cambridgeshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19200
+"E07000010","Fenland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",62.7
+"E07000010","Fenland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19200
+"E07000011","Huntingdonshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",79.5
+"E07000011","Huntingdonshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",43100
+"E07000012","South Cambridgeshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",80.1
+"E07000012","South Cambridgeshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",37200
+"E07000066","Basildon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.1
+"E07000066","Basildon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",42900
+"E07000067","Braintree","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.0
+"E07000067","Braintree","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",32400
+"E07000068","Brentwood","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.8
+"E07000068","Brentwood","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",16000
+"E07000069","Castle Point","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.8
+"E07000069","Castle Point","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",18400
+"E07000070","Chelmsford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.0
+"E07000070","Chelmsford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",37100
+"E07000071","Colchester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.9
+"E07000071","Colchester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",43300
+"E07000072","Epping Forest","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.5
+"E07000072","Epping Forest","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",28900
+"E07000073","Harlow","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.8
+"E07000073","Harlow","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",20800
+"E07000074","Maldon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",59.9
+"E07000074","Maldon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",11800
+"E07000075","Rochford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.2
+"E07000075","Rochford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",20800
+"E07000076","Tendring","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",58.4
+"E07000076","Tendring","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",23000
+"E07000077","Uttlesford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",78.9
+"E07000077","Uttlesford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",20400
+"E07000095","Broxbourne","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.8
+"E07000095","Broxbourne","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21100
+"E07000096","Dacorum","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.5
+"E07000096","Dacorum","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",36100
+"E07000242","East Hertfordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.6
+"E07000242","East Hertfordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",34700
+"E07000098","Hertsmere","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.4
+"E07000098","Hertsmere","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24200
+"E07000099","North Hertfordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",78.3
+"E07000099","North Hertfordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",31100
+"E07000240","St Albans","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.6
+"E07000240","St Albans","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",31000
+"E07000243","Stevenage","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.1
+"E07000243","Stevenage","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21000
+"E07000102","Three Rivers","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.0
+"E07000102","Three Rivers","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",20900
+"E07000103","Watford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",78.3
+"E07000103","Watford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24700
+"E07000241","Welwyn Hatfield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.8
+"E07000241","Welwyn Hatfield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26300
+"E07000143","Breckland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.4
+"E07000143","Breckland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",27700
+"E07000144","Broadland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.8
+"E07000144","Broadland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",27400
+"E07000145","Great Yarmouth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.9
+"E07000145","Great Yarmouth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",18900
+"E07000146","King's Lynn and West Norfolk","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.7
+"E07000146","King's Lynn and West Norfolk","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",31400
+"E07000147","North Norfolk","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.7
+"E07000147","North Norfolk","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",18900
+"E07000148","Norwich","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.8
+"E07000148","Norwich","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",35400
+"E07000149","South Norfolk","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.6
+"E07000149","South Norfolk","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",30700
+"E07000200","Babergh","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.8
+"E07000200","Babergh","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",18800
+"E07000201","Forest Heath","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.4
+"E07000201","Forest Heath","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",13300
+"E07000202","Ipswich","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.3
+"E07000202","Ipswich","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",32400
+"E07000203","Mid Suffolk","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.1
+"E07000203","Mid Suffolk","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21800
+"E07000204","St Edmundsbury","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",79.2
+"E07000204","St Edmundsbury","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26400
+"E07000205","Suffolk Coastal","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.9
+"E07000205","Suffolk Coastal","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",25500
+"E07000206","Waveney","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.7
+"E07000206","Waveney","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24100
+"E09000007","Camden","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",64.7
+"E09000007","Camden","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",54400
+"E09000001","City of London","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",
+"E09000001","City of London","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",
+"E09000012","Hackney","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",61.6
+"E09000012","Hackney","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",61200
+"E09000013","Hammersmith and Fulham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.9
+"E09000013","Hammersmith and Fulham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",45800
+"E09000014","Haringey","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.5
+"E09000014","Haringey","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",62100
+"E09000019","Islington","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.2
+"E09000019","Islington","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",57900
+"E09000020","Kensington and Chelsea","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",59.7
+"E09000020","Kensington and Chelsea","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",32900
+"E09000022","Lambeth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.9
+"E09000022","Lambeth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",91400
+"E09000023","Lewisham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.7
+"E09000023","Lewisham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",71400
+"E09000025","Newham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",56.5
+"E09000025","Newham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",62800
+"E09000028","Southwark","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.7
+"E09000028","Southwark","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",81800
+"E09000030","Tower Hamlets","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",62.4
+"E09000030","Tower Hamlets","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",63300
+"E09000032","Wandsworth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.3
+"E09000032","Wandsworth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",88000
+"E09000033","Westminster","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",62.1
+"E09000033","Westminster","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",47800
+"E09000002","Barking and Dagenham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",55.4
+"E09000002","Barking and Dagenham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",36800
+"E09000003","Barnet","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.6
+"E09000003","Barnet","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",83500
+"E09000004","Bexley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.7
+"E09000004","Bexley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",56800
+"E09000005","Brent","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",59.9
+"E09000005","Brent","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",62500
+"E09000006","Bromley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.8
+"E09000006","Bromley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",73900
+"E09000008","Croydon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.1
+"E09000008","Croydon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",89900
+"E09000009","Ealing","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",61.8
+"E09000009","Ealing","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",67600
+"E09000010","Enfield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.9
+"E09000010","Enfield","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",73500
+"E09000011","Greenwich","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.8
+"E09000011","Greenwich","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",61800
+"E09000015","Harrow","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.9
+"E09000015","Harrow","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",49900
+"E09000016","Havering","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.2
+"E09000016","Havering","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",56100
+"E09000017","Hillingdon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.7
+"E09000017","Hillingdon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",67000
+"E09000018","Hounslow","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",61.9
+"E09000018","Hounslow","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",53600
+"E09000021","Kingston upon Thames","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.2
+"E09000021","Kingston upon Thames","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",39400
+"E09000024","Merton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.4
+"E09000024","Merton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",49200
+"E09000026","Redbridge","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",59.7
+"E09000026","Redbridge","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",57800
+"E09000027","Richmond upon Thames","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.4
+"E09000027","Richmond upon Thames","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",47500
+"E09000029","Sutton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.7
+"E09000029","Sutton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",43900
+"E09000031","Waltham Forest","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.9
+"E09000031","Waltham Forest","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",61900
+"E06000036","Bracknell Forest","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",79.7
+"E06000036","Bracknell Forest","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",30800
+"E06000043","Brighton and Hove","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.1
+"E06000043","Brighton and Hove","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",69900
+"E06000046","Isle of Wight","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.2
+"E06000046","Isle of Wight","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",27600
+"E06000035","Medway","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.6
+"E06000035","Medway","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",58400
+"E06000042","Milton Keynes","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.0
+"E06000042","Milton Keynes","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",57800
+"E06000044","Portsmouth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.7
+"E06000044","Portsmouth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",45300
+"E06000038","Reading","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.3
+"E06000038","Reading","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",38300
+"E06000039","Slough","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.7
+"E06000039","Slough","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",31200
+"E06000045","Southampton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.7
+"E06000045","Southampton","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",56200
+"E06000037","West Berkshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.6
+"E06000037","West Berkshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",37400
+"E06000040","Windsor and Maidenhead","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.6
+"E06000040","Windsor and Maidenhead","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",34400
+"E06000041","Wokingham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.5
+"E06000041","Wokingham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",35200
+"E07000004","Aylesbury Vale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.9
+"E07000004","Aylesbury Vale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",44400
+"E07000005","Chiltern","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.2
+"E07000005","Chiltern","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19400
+"E07000006","South Bucks","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.2
+"E07000006","South Bucks","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",13300
+"E07000007","Wycombe","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.5
+"E07000007","Wycombe","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",40900
+"E07000061","Eastbourne","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.5
+"E07000061","Eastbourne","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",18900
+"E07000062","Hastings","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.5
+"E07000062","Hastings","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",18500
+"E07000063","Lewes","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",80.1
+"E07000063","Lewes","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",23200
+"E07000064","Rother","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.1
+"E07000064","Rother","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",17900
+"E07000065","Wealden","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.1
+"E07000065","Wealden","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",33500
+"E07000084","Basingstoke and Deane","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.0
+"E07000084","Basingstoke and Deane","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",40800
+"E07000085","East Hampshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.9
+"E07000085","East Hampshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26000
+"E07000086","Eastleigh","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.7
+"E07000086","Eastleigh","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",31900
+"E07000087","Fareham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.6
+"E07000087","Fareham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24800
+"E07000088","Gosport","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.9
+"E07000088","Gosport","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",18500
+"E07000089","Hart","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.0
+"E07000089","Hart","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19900
+"E07000090","Havant","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.0
+"E07000090","Havant","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26200
+"E07000091","New Forest","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.1
+"E07000091","New Forest","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",37700
+"E07000092","Rushmoor","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",86.0
+"E07000092","Rushmoor","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",27200
+"E07000093","Test Valley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",80.6
+"E07000093","Test Valley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",29800
+"E07000094","Winchester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.3
+"E07000094","Winchester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",30800
+"E07000105","Ashford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.0
+"E07000105","Ashford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24500
+"E07000106","Canterbury","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",55.6
+"E07000106","Canterbury","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",28400
+"E07000107","Dartford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.8
+"E07000107","Dartford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",25000
+"E07000108","Dover","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.9
+"E07000108","Dover","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24900
+"E07000109","Gravesham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.8
+"E07000109","Gravesham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24600
+"E07000110","Maidstone","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.1
+"E07000110","Maidstone","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",40300
+"E07000111","Sevenoaks","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.0
+"E07000111","Sevenoaks","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24700
+"E07000112","Folkestone and Hythe","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.0
+"E07000112","Folkestone and Hythe","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",20800
+"E07000113","Swale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.8
+"E07000113","Swale","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",28000
+"E07000114","Thanet","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.4
+"E07000114","Thanet","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",29000
+"E07000115","Tonbridge and Malling","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.3
+"E07000115","Tonbridge and Malling","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",28000
+"E07000116","Tunbridge Wells","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.4
+"E07000116","Tunbridge Wells","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",25100
+"E07000177","Cherwell","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.1
+"E07000177","Cherwell","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",34000
+"E07000178","Oxford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.3
+"E07000178","Oxford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",37800
+"E07000179","South Oxfordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",86.4
+"E07000179","South Oxfordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",36300
+"E07000180","Vale of White Horse","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.7
+"E07000180","Vale of White Horse","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",28300
+"E07000181","West Oxfordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",80.0
+"E07000181","West Oxfordshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26100
+"E07000207","Elmbridge","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.9
+"E07000207","Elmbridge","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26600
+"E07000208","Epsom and Ewell","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",79.9
+"E07000208","Epsom and Ewell","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",18100
+"E07000209","Guildford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.9
+"E07000209","Guildford","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",33000
+"E07000210","Mole Valley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",78.3
+"E07000210","Mole Valley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",20200
+"E07000211","Reigate and Banstead","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",78.4
+"E07000211","Reigate and Banstead","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",35300
+"E07000212","Runnymede","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.6
+"E07000212","Runnymede","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19700
+"E07000213","Spelthorne","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",79.1
+"E07000213","Spelthorne","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",23200
+"E07000214","Surrey Heath","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",80.5
+"E07000214","Surrey Heath","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",22400
+"E07000215","Tandridge","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",84.1
+"E07000215","Tandridge","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",22900
+"E07000216","Waverley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.2
+"E07000216","Waverley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",28400
+"E07000217","Woking","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",79.0
+"E07000217","Woking","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",23600
+"E07000223","Adur","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",78.0
+"E07000223","Adur","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",16100
+"E07000224","Arun","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.0
+"E07000224","Arun","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",30000
+"E07000225","Chichester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",82.3
+"E07000225","Chichester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",27600
+"E07000226","Crawley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",81.4
+"E07000226","Crawley","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",27600
+"E07000227","Horsham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.5
+"E07000227","Horsham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",28700
+"E07000228","Mid Sussex","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.9
+"E07000228","Mid Sussex","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",34300
+"E07000229","Worthing","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.4
+"E07000229","Worthing","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",25500
+"E06000022","Bath and North East Somerset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.5
+"E06000022","Bath and North East Somerset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",42400
+"E06000028","Bournemouth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.8
+"E06000028","Bournemouth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",42400
+"E06000023","Bristol, City of","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.8
+"E06000023","Bristol, City of","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",110200
+"E06000052","Cornwall","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.5
+"E06000052","Cornwall","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",116600
+"E06000053","Isles of Scilly","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",
+"E06000053","Isles of Scilly","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",
+"E06000024","North Somerset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.6
+"E06000024","North Somerset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",48500
+"E06000026","Plymouth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.3
+"E06000026","Plymouth","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",56600
+"E06000029","Poole","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.7
+"E06000029","Poole","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",32100
+"E06000025","South Gloucestershire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.6
+"E06000025","South Gloucestershire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",64900
+"E06000030","Swindon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.7
+"E06000030","Swindon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",49400
+"E06000027","Torbay","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.0
+"E06000027","Torbay","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26100
+"E06000054","Wiltshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.1
+"E06000054","Wiltshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",108900
+"E07000040","East Devon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.0
+"E07000040","East Devon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",29700
+"E07000041","Exeter","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.1
+"E07000041","Exeter","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",30600
+"E07000042","Mid Devon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",79.7
+"E07000042","Mid Devon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19300
+"E07000043","North Devon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",60.9
+"E07000043","North Devon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19400
+"E07000044","South Hams","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.2
+"E07000044","South Hams","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",16100
+"E07000045","Teignbridge","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",78.7
+"E07000045","Teignbridge","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",29600
+"E07000046","Torridge","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.9
+"E07000046","Torridge","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",13400
+"E07000047","West Devon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.9
+"E07000047","West Devon","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",11500
+"E07000048","Christchurch","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",88.8
+"E07000048","Christchurch","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",11200
+"E07000049","East Dorset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.8
+"E07000049","East Dorset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",18400
+"E07000050","North Dorset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.1
+"E07000050","North Dorset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",13900
+"E07000051","Purbeck","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.6
+"E07000051","Purbeck","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",10200
+"E07000052","West Dorset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.4
+"E07000052","West Dorset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",20400
+"E07000053","Weymouth and Portland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.8
+"E07000053","Weymouth and Portland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",12200
+"E07000078","Cheltenham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.4
+"E07000078","Cheltenham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",25700
+"E07000079","Cotswold","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.7
+"E07000079","Cotswold","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",20500
+"E07000080","Forest of Dean","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.3
+"E07000080","Forest of Dean","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",18200
+"E07000081","Gloucester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.6
+"E07000081","Gloucester","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",30200
+"E07000082","Stroud","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",87.7
+"E07000082","Stroud","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",31600
+"E07000083","Tewkesbury","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",75.4
+"E07000083","Tewkesbury","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21000
+"E07000187","Mendip","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.5
+"E07000187","Mendip","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24500
+"E07000188","Sedgemoor","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.8
+"E07000188","Sedgemoor","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24900
+"E07000189","South Somerset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.0
+"E07000189","South Somerset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",37100
+"E07000190","Taunton Deane","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.0
+"E07000190","Taunton Deane","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24800
+"E07000191","West Somerset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.7
+"E07000191","West Somerset","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",6200
+"W06000001","Isle of Anglesey","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.6
+"W06000001","Isle of Anglesey","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",14300
+"W06000002","Gwynedd","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.4
+"W06000002","Gwynedd","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24800
+"W06000003","Conwy","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.5
+"W06000003","Conwy","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",22500
+"W06000004","Denbighshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.8
+"W06000004","Denbighshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",18800
+"W06000005","Flintshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.5
+"W06000005","Flintshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",33600
+"W06000006","Wrexham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.9
+"W06000006","Wrexham","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",29400
+"W06000023","Powys","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.5
+"W06000023","Powys","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",27900
+"W06000008","Ceredigion","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.1
+"W06000008","Ceredigion","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",14700
+"W06000009","Pembrokeshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.5
+"W06000009","Pembrokeshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",25600
+"W06000010","Carmarthenshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.5
+"W06000010","Carmarthenshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",39300
+"W06000011","Swansea","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.4
+"W06000011","Swansea","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",49500
+"W06000012","Neath Port Talbot","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",61.5
+"W06000012","Neath Port Talbot","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",27100
+"W06000013","Bridgend","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.7
+"W06000013","Bridgend","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",30400
+"W06000014","Vale of Glamorgan","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.8
+"W06000014","Vale of Glamorgan","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26700
+"W06000015","Cardiff","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",66.4
+"W06000015","Cardiff","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",81000
+"W06000016","Rhondda Cynon Taff","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.4
+"W06000016","Rhondda Cynon Taff","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",49000
+"W06000024","Merthyr Tydfil","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",65.0
+"W06000024","Merthyr Tydfil","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",12400
+"W06000018","Caerphilly","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.8
+"W06000018","Caerphilly","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",38800
+"W06000019","Blaenau Gwent","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.0
+"W06000019","Blaenau Gwent","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",13800
+"W06000020","Torfaen","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.6
+"W06000020","Torfaen","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19800
+"W06000021","Monmouthshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.9
+"W06000021","Monmouthshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",20600
+"W06000022","Newport","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.6
+"W06000022","Newport","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",29800
+"S12000033","Aberdeen City","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.8
+"S12000033","Aberdeen City","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",56700
+"S12000034","Aberdeenshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.2
+"S12000034","Aberdeenshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",59700
+"S12000041","Angus","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.6
+"S12000041","Angus","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",26400
+"S12000035","Argyll and Bute","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.8
+"S12000035","Argyll and Bute","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",17600
+"S12000005","Clackmannanshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.6
+"S12000005","Clackmannanshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",10400
+"S12000006","Dumfries and Galloway","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.0
+"S12000006","Dumfries and Galloway","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",32300
+"S12000042","Dundee City","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",62.6
+"S12000042","Dundee City","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",31400
+"S12000008","East Ayrshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",61.7
+"S12000008","East Ayrshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24200
+"S12000045","East Dunbartonshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.7
+"S12000045","East Dunbartonshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24000
+"S12000010","East Lothian","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.9
+"S12000010","East Lothian","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",22700
+"S12000011","East Renfrewshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",74.0
+"S12000011","East Renfrewshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21800
+"S12000036","City of Edinburgh","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.0
+"S12000036","City of Edinburgh","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",117900
+"S12000013","Na h-Eileanan Siar","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.4
+"S12000013","Na h-Eileanan Siar","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",6100
+"S12000014","Falkirk","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.0
+"S12000014","Falkirk","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",36500
+"S12000015","Fife","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",67.6
+"S12000015","Fife","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",81100
+"S12000046","Glasgow City","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",63.1
+"S12000046","Glasgow City","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",137200
+"S12000017","Highland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",77.1
+"S12000017","Highland","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",54800
+"S12000018","Inverclyde","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.9
+"S12000018","Inverclyde","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",17700
+"S12000019","Midlothian","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.9
+"S12000019","Midlothian","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19600
+"S12000020","Moray","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",68.9
+"S12000020","Moray","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",19700
+"S12000021","North Ayrshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",58.0
+"S12000021","North Ayrshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",25200
+"S12000044","North Lanarkshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.6
+"S12000044","North Lanarkshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",80300
+"S12000023","Orkney Islands","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",91.8
+"S12000023","Orkney Islands","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",5800
+"S12000024","Perth and Kinross","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",76.3
+"S12000024","Perth and Kinross","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",34900
+"S12000038","Renfrewshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",72.9
+"S12000038","Renfrewshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",41700
+"S12000026","Scottish Borders","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.3
+"S12000026","Scottish Borders","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",24200
+"S12000027","Shetland Islands","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",86.6
+"S12000027","Shetland Islands","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",6000
+"S12000028","South Ayrshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",71.5
+"S12000028","South Ayrshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",25100
+"S12000029","South Lanarkshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",73.1
+"S12000029","South Lanarkshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",75900
+"S12000030","Stirling","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.9
+"S12000030","Stirling","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21000
+"S12000039","West Dunbartonshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",70.5
+"S12000039","West Dunbartonshire","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",21100
+"S12000040","West Lothian","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Variable",69.5
+"S12000040","West Lothian","Jul 2015-Jun 2016","Employment rate females - aged 16-64","Numerator",41500

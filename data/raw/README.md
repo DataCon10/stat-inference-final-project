@@ -43,6 +43,7 @@ When sourcing covariates independently, follow these 4 rules so everyone's files
 | `nomis_census2011_ethnicity_ew.csv` | **Ethnicity** (`KS201EW`: % White British, Asian, Black, Mixed, Other) | 2011 Census | **348 / 348 E&W LADs** | Missing 32 Scottish LADs (can upgrade to Tier 1 with `KS201SC`) |
 | `nomis_census2011_household_size_ew.csv` | **Household size** (`QS406EW`: avg persons/household, % 1-person households) | 2011 Census | **348 / 348 E&W LADs** | Missing 32 Scottish LADs (can upgrade to Tier 1 with `QS406SC`) |
 | `tier2/nomis_census2011_national_identity_ew.csv` | **National identity** (`KS202EW`: % English-only vs. British / Welsh) | 2011 Census | **348 / 348 E&W LADs** | Strong cultural predictor; E&W only |
+| `tier2/nomis_census2011_passports_ew.csv` | **Passports held** (`KS205EW`: % UK, % Irish, % Other EU non-voting, % No passport) | 2011 Census | **348 / 348 E&W LADs** | Separates eligible voters from non-voting EU residents + tracks "No passport" |
 | `tier2/ons_drug_misuse_deaths_la_ew.xlsx` | **Drug-poisoning & drug-misuse deaths / mortality rates** (filter to 2014–2016!) | 2014–2016 | **305 / 348 E&W LADs** | 2025 boundaries (43 merged councils); noisy rates in tiny districts |
 
 ---

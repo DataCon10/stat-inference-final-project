@@ -1,0 +1,149 @@
+Column,Tier,Source,In_GB_378,In_Eng_324,Min,Median,Max
+Region_Code,ID / Outcome,Electoral Commission / BFN,True,True,,,
+Region,ID / Outcome,Electoral Commission / BFN,True,True,,,
+Area_Code,ID / Outcome,Electoral Commission / BFN,True,True,,,
+Area,ID / Outcome,Electoral Commission / BFN,True,True,,,
+Electorate,ID / Outcome,Electoral Commission / BFN,True,True,16658.0,97020.0,707293.0
+Pct_Turnout,ID / Outcome,Electoral Commission / BFN,True,True,56.25,74.345,83.57
+Votes_Cast,ID / Outcome,Electoral Commission / BFN,True,True,11402.0,72771.0,451316.0
+Valid_Votes,ID / Outcome,Electoral Commission / BFN,True,True,11382.0,72739.0,450702.0
+Remain,ID / Outcome,Electoral Commission / BFN,True,True,6907.0,33623.0,223451.0
+Leave,ID / Outcome,Electoral Commission / BFN,True,True,4193.0,37633.5,227251.0
+Pct_Remain,ID / Outcome,Electoral Commission / BFN,True,True,24.44,45.665,78.62
+Pct_Leave,ID / Outcome,Electoral Commission / BFN,True,True,21.38,54.335,75.56
+Pct_Rejected,ID / Outcome,Electoral Commission / BFN,True,True,0.03,0.07,0.24
+EU75Leaveshare,Baseline Political,BFN (2017),True,True,0.2333,0.3057,0.5832
+pensionergrowth20012011,Baseline Demo,BFN (2017),True,True,-0.1373,0.1858,0.4398
+ResidentAge30to44share,Baseline Demo,BFN (2017),True,True,0.1694,0.2226,0.2917
+ResidentAge60plusshare,Baseline Demo,BFN (2017),True,True,0.1226,0.2123,0.3604
+median_hourly_pay2005,Baseline Demo,BFN (2017),True,True,7.68,10.475,21.68
+median_hourly_pay_growth,Baseline Demo,BFN (2017),True,True,-0.0918,0.236,0.6611
+MEP_Turnout,Baseline Political,BFN (2017),True,True,23.2,35.25,48.8
+MEP_ConPct,Baseline Political,BFN (2017),True,True,5.71,26.34,43.12
+MEP_LabPct,Baseline Political,BFN (2017),True,True,6.12,20.73,58.45
+MEP_LDPct,Baseline Political,BFN (2017),True,True,1.31,5.735,35.33
+MEP_UKIPPct,Baseline Political,BFN (2017),True,True,4.9,30.845,51.58
+MEP_GreenPct,Baseline Political,BFN (2017),True,True,2.33,6.96,24.53
+MEP_BNPPct,Baseline Political,BFN (2017),True,True,0.33,0.91,3.78
+Total_EconomyEU_dependence,Baseline Demo,BFN (2017),True,True,0.033,0.095,0.147
+noqual_2001_sh,Baseline Demo,BFN (2017),True,True,0.1626,0.3552,0.5261
+quall2_2001_sh,Baseline Demo,BFN (2017),True,True,0.1184,0.2015,0.248
+quall3_2001_sh,Baseline Demo,BFN (2017),True,True,0.0415,0.0743,0.1901
+quall4plus_2001_sh,Baseline Demo,BFN (2017),True,True,0.0846,0.1773,0.5153
+noqual_sh_growth,Baseline Demo,BFN (2017),True,True,-0.0885,-0.0463,0.0739
+quall2_sh_growth,Baseline Demo,BFN (2017),True,True,-0.0745,-0.0416,0.0005
+quall3_sh_growth,Baseline Demo,BFN (2017),True,True,-0.0323,0.0446,0.0768
+quall4plus_sh_growth,Baseline Demo,BFN (2017),True,True,0.0115,0.0749,0.114
+ind2001_Agriculture_sh,Baseline Demo,BFN (2017),True,True,0.0015,0.0115,0.1381
+ind2001_Mining_sh,Baseline Demo,BFN (2017),True,True,0.0004,0.0018,0.0862
+ind2001_Manufacturing_sh,Baseline Demo,BFN (2017),True,True,0.0538,0.1478,0.3369
+ind2001_Construction_sh,Baseline Demo,BFN (2017),True,True,0.0181,0.0711,0.1087
+ind2001_Retail_sh,Baseline Demo,BFN (2017),True,True,0.1002,0.1674,0.2413
+ind2001_HotelRestaurant_sh,Baseline Demo,BFN (2017),True,True,0.0284,0.0452,0.1347
+ind2001_Transport_sh,Baseline Demo,BFN (2017),True,True,0.0384,0.0644,0.2114
+ind2001_Finance_sh,Baseline Demo,BFN (2017),True,True,0.0106,0.0366,0.1717
+AgricultureShareGrowth,Baseline Demo,BFN (2017),True,True,-0.0378,-0.0062,-0.0012
+MiningShareGrowth,Baseline Demo,BFN (2017),True,True,-0.0163,-0.0004,0.0084
+ManufacturingShareGrowth,Baseline Demo,BFN (2017),True,True,-0.1409,-0.0544,0.0014
+ConstructionShareGrowth,Baseline Demo,BFN (2017),True,True,-0.0058,0.0097,0.0352
+RetailShareGrowth,Baseline Demo,BFN (2017),True,True,-0.0403,-0.0078,0.0262
+HotelRestaurantShareGrowth,Baseline Demo,BFN (2017),True,True,-0.0078,0.0055,0.0457
+TransportShareGrowth,Baseline Demo,BFN (2017),True,True,-0.0442,0.0133,0.0825
+FinanceShareGrowth,Baseline Demo,BFN (2017),True,True,-0.0347,-0.004,0.0467
+ResidentUnder30share,Baseline Demo,BFN (2017),True,True,0.269,0.3609,0.525
+Ownedshare2001,Baseline Demo,BFN (2017),True,True,0.2739,0.7197,0.8817
+CouncilRented2001,Baseline Demo,BFN (2017),True,True,0.0041,0.1092,0.4234
+CouncilRentedGrowth,Baseline Demo,BFN (2017),True,True,-0.2585,-0.026,0.0086
+PrivateRentedGrowth,Baseline Demo,BFN (2017),True,True,0.0005,0.0539,0.1585
+OwnedshareGrowth,Baseline Demo,BFN (2017),True,True,-0.1335,-0.0388,0.0444
+PublicEmployment2014,Baseline Demo,BFN (2017),True,True,0.0526,0.1739,0.5161
+PublicEmploymentGrowth,Baseline Demo,BFN (2017),True,True,-0.1667,-0.0288,0.0359
+MigrantEUAccessionGrowth,Baseline Demo,BFN (2017),True,True,-0.0038,0.012,0.1212
+MigrantOldEUMemberGrowth,Baseline Demo,BFN (2017),True,True,-0.0028,0.001,0.0494
+MigrantElsewhereGrowth,Baseline Demo,BFN (2017),True,True,-0.0195,0.0126,0.1846
+InitialEUAccession,Baseline Demo,BFN (2017),True,True,0.0001,0.0013,0.0161
+InitialOldEUMember,Baseline Demo,BFN (2017),True,True,0.0033,0.0101,0.1123
+InitialElsewhere,Baseline Demo,BFN (2017),True,True,-0.0005,0.0295,0.3711
+Prop_Leave,ID / Outcome,Electoral Commission / BFN,True,True,0.2138,0.5433,0.7556
+Logit_Leave,ID / Outcome,Electoral Commission / BFN,True,True,-1.3023,0.1738,1.1288
+log_Electorate,ID / Outcome,Electoral Commission / BFN,True,True,9.7206,11.4827,13.4692
+pop_log_density_2016,Tier 1 (Full GB),CK (ONS / NOMIS / Land Registry),True,True,2.1972,6.3008,9.6501
+pct_female_2016,Tier 1 (Full GB),CK (ONS / NOMIS / Land Registry),True,True,46.0098,50.81,52.4358
+median_age_2016,Tier 1 (Full GB),CK (ONS / NOMIS / Land Registry),True,True,30.0,42.65,54.6
+birth_rate_per1000_2016,Tier 1 (Full GB),CK (ONS / NOMIS / Land Registry),True,True,7.3164,11.0026,19.3403
+net_internal_mig_per1000_2016,Tier 1 (Full GB),CK (ONS / NOMIS / Land Registry),True,True,-24.7821,2.0022,17.6402
+pub_pct_change_2001_2016,Tier 1 (Full GB),CK (ONS / NOMIS / Land Registry),True,True,-55.5556,-21.6804,22.2222
+small_pub_pct_change_2001_2016,Tier 1 (Full GB),CK (ONS / NOMIS / Land Registry),True,True,-80.0,-37.5,100.0
+female_emp_rate_2016,Tier 1 (Full GB),CK (ONS / NOMIS / Land Registry),True,True,49.7,70.55,91.8
+house_price_jun2016,Tier 1 (Full GB),CK (ONS / NOMIS / Land Registry),True,True,73574.0,202312.0,1348547.0
+house_price_growth_2006_2016,Tier 1 (Full GB),CK (ONS / NOMIS / Land Registry),True,True,-14.1592,21.5557,130.9449
+gdp_2015_per_elector,Tier 1 (Full GB),SH (ONS GDP / Life Exp / Subsidies),True,True,16845.774,32887.0723,485181.3747
+gdp_growth_2010_2015,Tier 1 (Full GB),SH (ONS GDP / Life Exp / Subsidies),True,True,0.0422,0.1868,0.5521
+le_female_2013_15,Tier 1 (Full GB),SH (ONS GDP / Life Exp / Subsidies),True,True,78.8,83.3,86.5
+le_male_2013_15,Tier 1 (Full GB),SH (ONS GDP / Life Exp / Subsidies),True,True,73.4,79.6,82.7
+subs_2015_per_elector,Tier 1 (Full GB),SH (ONS GDP / Life Exp / Subsidies),True,True,15.4957,105.4863,2157.2467
+subs_growth_2010_2015,Tier 1 (Full GB),SH (ONS GDP / Life Exp / Subsidies),True,True,-0.6923,0.1429,10.5
+pubs_per_sqkm_2016,Tier 1 (Full GB),CK (ONS / NOMIS / Land Registry),True,True,0.0033,0.3267,20.9524
+pubs_per_10k_pop_2016,Tier 1 (Full GB),CK (ONS / NOMIS / Land Registry),True,True,0.9687,6.2018,18.2359
+pct_private_school_2016,Tier 2 (England),CK (NOMIS Census / DfE 2016),False,True,0.0,6.2904,51.8857
+pct_russell_group_2015,Tier 2 (England),CK (NOMIS Census / DfE 2016),False,True,1.0,11.0,33.0
+pct_top3rd_he_2015,Tier 2 (England),CK (NOMIS Census / DfE 2016),False,True,2.0,17.0,46.0
+pct_any_he_2015,Tier 2 (England),CK (NOMIS Census / DfE 2016),False,True,28.0,46.0,68.0
+pct_white_british_2011,Tier 2 (England),CK (NOMIS Census / DfE 2016),False,True,16.7,90.3,97.6
+pct_asian_2011,Tier 2 (England),CK (NOMIS Census / DfE 2016),False,True,0.4,2.5,43.5
+pct_black_2011,Tier 2 (England),CK (NOMIS Census / DfE 2016),False,True,0.0,0.7,27.2
+avg_household_size_2011,Tier 2 (England),CK (NOMIS Census / DfE 2016),False,True,1.986,2.3365,2.99
+pct_one_person_hh_2011,Tier 2 (England),CK (NOMIS Census / DfE 2016),False,True,22.4,29.1,46.5
+pct_english_only_2011,Tier 2 (England),CK (NOMIS Census / DfE 2016),False,True,20.1,66.3,77.5
+pct_british_only_2011,Tier 2 (England),CK (NOMIS Census / DfE 2016),False,True,10.1,15.9,41.6
+pass_dual_uk_eu_sh,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.0,0.0006,0.0079
+pass_dual_uk_ie_sh,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.0001,0.0006,0.0027
+pass_dual_uk_row_sh,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.0013,0.0056,0.055
+pass_eu_only_sh,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.0035,0.0201,0.188
+pass_irish_sh,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.0012,0.0047,0.0374
+pass_none_sh,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.0271,0.1468,0.2639
+pass_row_only_sh,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.0031,0.0163,0.2289
+imd_income_average_score,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.046,0.1225,0.276
+imd_employment_average_score,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.042,0.104,0.233
+imd_education_average_score,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,3.958,19.3425,44.134
+imd_health_average_score,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,-1.812,-0.191,1.489
+imd_crime_average_score,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,-1.125,-0.1635,1.019
+imd_barriers_average_score,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,8.343,21.0505,41.892
+imd_living_average_score,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,4.315,18.534,54.998
+crime_violence_against_the_person_per1k_electors,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,5.7131,20.3091,68.1358
+crime_sexual_offences_per1k_electors,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.9196,2.2087,6.7124
+crime_robbery_per1k_electors,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.0605,0.4938,13.2422
+crime_burglary_per1k_electors,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,3.0024,7.8432,26.4761
+crime_vehicle_offences_per1k_electors,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,1.9646,6.3238,31.2252
+crime_criminal_damage_and_arson_per1k_electors,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,4.8226,11.0163,28.8336
+crime_drug_offences_per1k_electors,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.5444,2.6373,17.3658
+crime_public_order_offences_per1k_electors,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.4984,3.7023,18.3781
+married_pct_2011,Tier 2 (England),Member 3 (Census Marriage & Religion),False,True,24.77,49.63,59.19
+christian_pct_2011,Tier 2 (England),Member 3 (Census Marriage & Religion),False,True,27.08,62.865,80.88
+no_religion_pct_2011,Tier 2 (England),Member 3 (Census Marriage & Religion),False,True,9.54,25.255,42.46
+muslim_pct_2011,Tier 2 (England),Member 3 (Census Marriage & Religion),False,True,0.08,0.915,34.51
+n_lads,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,12.0,33.0,67.0
+region_pop_2016,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,2636848.0,5515953.0,9026297.0
+region_electorate_2016,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,1934341.0,4114015.0,6465404.0
+region_pct_leave_2016,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,38.004,53.654,59.2565
+region_turnout_2016,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,67.2461,71.7118,76.7641
+con_share_ge2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,14.9,34.9,50.8
+lab_share_ge2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,17.7,32.9,46.9
+ld_share_ge2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,5.5,7.1,15.1
+ukip_share_ge2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,1.6,14.7,16.7
+turnout_ge2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,61.8,65.7,71.0
+rel_price_level_2016,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,98.5,98.7,107.0
+pct_exporters_to_eu_2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,18.0,29.7,33.3
+turnout_diff_2016_vs_2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,-3.7539,7.3892,8.2324
+goods_exports_percap_2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,2768.6965,3690.0772,4993.3336
+spend_percap_total,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,7624.389,8554.7762,10264.2145
+spend_percap_health,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,1792.5006,2069.9292,2462.2515
+spend_percap_education,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,1134.7087,1284.6172,1499.5633
+spend_percap_social_protection,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,3460.4445,3896.6975,4497.6953
+spend_percap_economic_affairs,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,429.8551,470.3847,993.0246
+spend_percap_housing_community,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,92.0965,116.0198,333.7836
+spend_percap_culture_recreation,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,79.2752,99.6426,234.9807
+spend_percap_public_order,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,327.7035,409.7136,632.1197
+spend_percap_environment,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,107.5726,155.2132,314.1438
+spend_percap_defence,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,0.7401,1.1377,1.2849
+spend_percap_general_public,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,92.5219,105.2109,204.4517

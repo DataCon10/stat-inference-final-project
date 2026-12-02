@@ -1,0 +1,111 @@
+variable,description,dtype,non_null_gb,missing_gb,in_nb02_all64,min,median,mean,max
+id,id,float64,380,0,False,1.0,190.5,190.5,380.0
+Region_Code,Region_Code,str,380,0,False,,,,
+Region,Region,str,380,0,False,,,,
+code,code,str,380,0,False,,,,
+Area,Area,str,380,0,False,,,,
+Electorate,Electorate,float64,380,0,False,1799.0,96425.5,118986.65,707293.0
+Pct_Turnout,Pct_Turnout,float64,380,0,False,56.25,74.345,73.7579,83.57
+Votes_Cast,Votes_Cast,float64,380,0,False,1424.0,72544.5,86228.0184,451316.0
+Valid_Votes,Valid_Votes,float64,380,0,False,1424.0,72511.5,86162.3395,450702.0
+Remain,Remain,float64,380,0,False,803.0,33475.0,41266.3474,223451.0
+Leave,Leave,float64,380,0,False,621.0,37573.5,44895.9921,227251.0
+Pct_Remain,Pct_Remain,float64,380,0,False,24.44,45.7,46.8592,78.62
+Pct_Leave,% Leave in 2016 referendum,float64,380,0,False,21.38,54.3,53.1408,75.56
+Pct_Rejected,Pct_Rejected,float64,380,0,False,0.0,0.07,0.0729,0.24
+EU75Leaveshare,1975 referendum Leave share,float64,380,0,True,0.2333,0.3057,0.3135,0.5832
+pensionergrowth20012011,Population 60 older growth (2001-2011),float64,380,0,True,-0.1373,0.1858,0.1822,0.4398
+ResidentAge30to44share,Population 30 - 44 yrs (2001),float64,380,0,True,0.1694,0.2226,0.2238,0.2917
+ResidentAge45to59share,Population 45 - 59 yrs (2001),float64,380,0,True,0.1126,0.1988,0.1954,0.2322
+ResidentAge60plusshare,Population 60 older (2001),float64,380,0,True,0.1226,0.2123,0.2153,0.3604
+median_hourly_pay2005,Median hourly pay (2005),float64,380,0,True,6.03,10.475,10.9654,21.68
+median_hourly_pay_growth,Median hourly pay change (2005-2015),float64,380,0,True,-0.0918,0.2343,0.2355,0.6611
+mean_hourly_pay2005,Mean hourly pay (2005),float64,380,0,True,6.43,12.44,13.2237,34.9
+mean_hourly_pay_growth,Mean hourly pay growth (2005-2015),float64,380,0,True,-0.2378,0.2281,0.2305,2.8989
+iqrpay2005,Interquartile pay range (2005),float64,371,9,False,5.26,9.2,9.9332,35.07
+EU_2001Migrantshare,EU migrant resident share (2001),float64,380,0,True,0.0033,0.0101,0.0132,0.1123
+NONEU_2001Migrantshare,Non-EU migrant resident share (2001),float64,380,0,True,0.0066,0.0305,0.0519,0.3816
+EU_Migrantgrowth,EU migrant resident growth (2001-2011),float64,380,0,True,0.0007,0.0146,0.022,0.1376
+NONEU_Migrantgrowth,Non-EU migrant resident growth (2001-2011),float64,380,0,True,-0.0212,0.0112,0.023,0.1794
+unqualifiedsharechange,Change in low skilled labour force share (2001-2011),float64,380,0,True,-0.0425,0.018,0.0217,0.1461
+self_employment_rate_aps,Self-employment rate (2015),float64,378,2,False,2.9,10.0,10.605,30.6
+umemployment_rate_aps,Unemployment rate (2015),float64,377,3,False,1.6,4.9,5.2605,12.1
+economic_activity_rate_aps2015,Participation rate (2015),float64,379,1,False,64.6,79.0,78.7156,92.6
+MEP_Turnout,EP election turnout (2014),float64,380,0,True,23.2,35.25,35.2037,48.8
+MEP_ConPct,EP election Conservative Party vote share (2014),float64,380,0,True,5.71,26.34,25.4369,43.12
+MEP_LabPct,EP election Labour Party vote share (2014),float64,380,0,True,6.12,20.73,22.5796,58.45
+MEP_LDPct,EP election Lib-Dem vote share (2014),float64,380,0,True,1.31,5.745,6.8672,35.33
+MEP_UKIPPct,EP election UKIP vote share (2014),float64,380,0,True,4.9,30.81,29.17,51.58
+MEP_GreenPct,EP election Green Party vote share (2014),float64,380,0,True,2.33,6.965,7.5472,24.53
+MEP_BNPPct,EP election British National Party vote share (2014),float64,380,0,True,0.33,0.905,1.1212,3.78
+Total_EconomyEU_dependence,Total economy EU dependence (2010),float64,380,0,True,0.033,0.095,0.0967,0.147
+TotalImpactFLWAAYR,Total fiscal cuts (2010-2015),float64,379,1,False,177.0,435.0,447.847,914.0
+TREATED_WITHIN_62_DAYS,Share of suspected cancer patient treated within 62 Days (2015),float64,379,1,False,33.3,82.67,82.7088,100.0
+PRCP_AMT22,PRCP_AMT22,float64,376,4,False,0.0,0.4,2.0559,26.4
+PRCP_AMT23,PRCP_AMT23,float64,376,4,False,0.0,0.6,24.0176,123.6
+life_sat_mean,Mean life satisfaction APS well-being data (2015),float64,378,2,False,6.97,7.57,7.5669,8.2
+life_sat_cv,CV life satisfaction APS well-being data (2015),float64,378,2,False,0.57,1.13,1.1731,3.05
+BREXITINDEXNARROW,Daily Mail/Sun/Express penetration,float64,185,195,False,0.0769,0.4286,0.4325,0.7778
+noqual_2001_sh,Share of res. pop. no qualifications (2001),float32,380,0,True,0.1256,0.3546,0.3542,0.5261
+quall1_2001_sh,Share of res. pop. qualification 1  (2001),float32,380,0,True,0.0592,0.175,0.1767,0.2971
+quall2_2001_sh,Share of res. pop. qualification 2  (2001),float32,380,0,True,0.1045,0.2015,0.1957,0.2644
+quall3_2001_sh,Share of res. pop. qualification 3  (2001),float32,380,0,True,0.0415,0.0745,0.079,0.1901
+quall4plus_2001_sh,Share of res. pop. qualification 4+ (2001),float32,380,0,True,0.0846,0.1779,0.1944,0.6011
+noqual_sh_growth,Share of res. pop. no qualifications growth (2001-2011),float32,380,0,True,-0.0885,-0.0461,-0.0427,0.0739
+quall1_sh_growth,Share of res. pop. qualification 1  growth (2001-2011),float32,380,0,True,-0.0618,-0.0348,-0.0331,-0.004
+quall2_sh_growth,Share of res. pop. qualification 2  growth (2001-2011),float32,380,0,True,-0.098,-0.0416,-0.0402,0.0005
+quall3_sh_growth,Share of res. pop. qualification 3  growth (2001-2011),float32,380,0,True,-0.038,0.0446,0.0411,0.0768
+quall4plus_sh_growth,Share of res. pop. qualification 4+ growth (2001-2011),float32,380,0,True,0.0115,0.075,0.0749,0.1159
+ind2001_Agriculture_sh,Agriculture employment share (2001),float32,380,0,True,0.0012,0.0115,0.0203,0.1381
+ind2001_Mining_sh,Mining employment share (2001),float32,380,0,True,0.0004,0.0018,0.0035,0.0862
+ind2001_Manufacturing_sh,Manufacturing employment share (2001),float32,380,0,True,0.0401,0.1472,0.1513,0.3369
+ind2001_Construction_sh,Construction employment share (2001),float32,380,0,True,0.0103,0.0711,0.0702,0.1087
+ind2001_Retail_sh,Retail employment share (2001),float32,380,0,True,0.0522,0.1673,0.1665,0.2413
+ind2001_HotelRestaurant_sh,Hotel/restaurant employment share (2001),float32,380,0,True,0.0284,0.0452,0.0495,0.2935
+ind2001_Transport_sh,Transport employment share (2001),float32,380,0,True,0.0384,0.0644,0.0685,0.2114
+ind2001_Finance_sh,Finance employment share (2001),float32,380,0,True,0.0079,0.0366,0.044,0.1765
+AgricultureShareGrowth,Agriculture employment share change (2001-2011),float32,380,0,True,-0.0378,-0.0062,-0.0079,-0.0007
+MiningShareGrowth,Mining employment share change (2001-2011),float32,380,0,True,-0.0163,-0.0004,-0.0007,0.0084
+ManufacturingShareGrowth,Manufacturing employment share change (2001-2011),float32,380,0,True,-0.1409,-0.0543,-0.058,0.0014
+ConstructionShareGrowth,Construction employment share change (2001-2011),float32,380,0,True,-0.0058,0.0097,0.0097,0.0352
+RetailShareGrowth,Retail employment share change (2001-2011),float32,380,0,True,-0.0418,-0.0078,-0.0074,0.0262
+HotelRestaurantShareGrowth,Hotel/restaurant employment share change (2001-2011),float32,380,0,True,-0.0547,0.0055,0.0065,0.0457
+TransportShareGrowth,Transport employment share change (2001-2011),float32,380,0,True,-0.0442,0.0135,0.017,0.0825
+FinanceShareGrowth,Finance employment share change (2001-2011),float32,380,0,True,-0.0347,-0.004,-0.0041,0.0482
+ResidentUnder30share,Population under 30 yrs (2001),float32,380,0,True,0.269,0.3607,0.3654,0.525
+eufundspercapitapayment13,EU Structural Funds per capita (2013),float32,369,11,False,0.9913,14.4424,46.7984,829.7051
+PrivateRentedshare2001,Private rented share (2001),float32,380,0,True,0.0173,0.0719,0.0806,0.2963
+Ownedshare2001,Owned (outright + mortgage) share (2001),float32,380,0,True,0.2739,0.7192,0.6984,0.8817
+CouncilRented2001,Council rented share (2001),float32,380,0,True,0.0041,0.1093,0.1237,0.4234
+CouncilRentedGrowth,Council rented share growth (2001-2011),float32,380,0,True,-0.2585,-0.026,-0.0379,0.0086
+PrivateRentedGrowth,Privated rented share growth (2001-2011),float32,380,0,True,-0.0207,0.0539,0.0582,0.1585
+OwnedshareGrowth,Owned (outright + mortgage) share growth (2001-2011),float32,380,0,True,-0.1335,-0.0388,-0.0396,0.0444
+PublicEmployment2014,Public employment share (2014),float32,380,0,True,0.0,0.1735,0.181,0.5161
+PublicEmployment2009,Public employment share (2009),float32,380,0,True,0.0,0.2092,0.2111,0.5
+PublicEmploymentGrowth,Public employment share growth (2009-2014),float32,380,0,True,-0.1667,-0.0287,-0.0301,0.0359
+iqrpayGrowth,Interquartile pay range growth (2005-2015),float32,367,13,False,-0.2407,0.2063,0.1993,0.6643
+MigrantEUAccessionGrowth,EU accession migrant growth (2001-2011),float32,380,0,True,-0.0038,0.012,0.017,0.1212
+MigrantOldEUMemberGrowth,EU 15 migrant growth (2001-2011),float32,380,0,True,-0.0028,0.001,0.0031,0.0494
+MigrantElsewhereGrowth,Migrants from elsewhere growth (2001-2011),float32,380,0,True,-0.0195,0.0126,0.0249,0.1846
+InitialEUAccession,Initial EU accession migrant resident share (2001),float32,380,0,True,0.0,0.0013,0.0018,0.0161
+InitialOldEUMember,Initial EU 15 migrant resident share (2001),float32,380,0,True,0.0033,0.0101,0.0132,0.1123
+InitialElsewhere,Initial migrants from elsewhere resident share (2001),float32,380,0,True,-0.0005,0.0295,0.0501,0.3711
+CommutingToLondon,Share of residents commuting to London (2011),float32,376,4,False,0.0,0.0011,0.0174,0.2472
+rr_1,Region==East,float64,380,0,False,0.0,0.0,0.1237,1.0
+rr_2,Region==East Midlands,float64,380,0,False,0.0,0.0,0.1053,1.0
+rr_3,Region==London,float64,380,0,False,0.0,0.0,0.0868,1.0
+rr_4,Region==North East,float64,380,0,False,0.0,0.0,0.0316,1.0
+rr_5,Region==North West,float64,380,0,False,0.0,0.0,0.1026,1.0
+rr_6,Region==Northern Ireland,float64,380,0,False,0.0,0.0,0.0,0.0
+rr_7,Region==Scotland,float64,380,0,False,0.0,0.0,0.0842,1.0
+rr_8,Region==South East,float64,380,0,False,0.0,0.0,0.1763,1.0
+rr_9,Region==South West,float64,380,0,False,0.0,0.0,0.0974,1.0
+rr_10,Region==Wales,float64,380,0,False,0.0,0.0,0.0579,1.0
+rr_11,Region==West Midlands,float64,380,0,False,0.0,0.0,0.0789,1.0
+rr_12,Region==Yorkshire and The Humber,float64,380,0,False,0.0,0.0,0.0553,1.0
+cc_1,country==E1,float64,380,0,False,0.0,1.0,0.8579,1.0
+cc_2,country==N9,float64,380,0,False,0.0,0.0,0.0,0.0
+cc_3,country==S9,float64,380,0,False,0.0,0.0,0.0842,1.0
+cc_4,country==W9,float64,380,0,False,0.0,0.0,0.0579,1.0
+anyrain23,,float32,376,4,False,0.0,1.0,0.5399,1.0
+anyrain22,,float32,376,4,False,0.0,1.0,0.6303,1.0

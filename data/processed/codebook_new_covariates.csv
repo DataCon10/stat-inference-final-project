@@ -1,0 +1,33 @@
+Covariate,Tier,Sample_N,Non_Null,Missing,Min,Median,Max
+pop_total_2016,Tier 1 (Full GB),380,380,0,2308.0,131060.0,1124569.0
+area_sqkm,Tier 1 (Full GB),380,380,0,3.0,264.0,25657.0
+pop_density_2016,Tier 1 (Full GB),380,380,0,9.0,545.0,15524.0
+pct_female_2016,Tier 1 (Full GB),380,380,0,44.591,50.808,52.436
+median_age_2016,Tier 1 (Full GB),380,380,0,30.0,42.65,54.6
+birth_rate_per1000_2016,Tier 1 (Full GB),380,380,0,5.633,10.972,19.34
+net_internal_mig_per1000_2016,Tier 1 (Full GB),380,380,0,-24.782,1.938,17.64
+female_emp_rate_2016,Tier 1 (Full GB),380,378,2,49.7,70.55,91.8
+pubs_2016,Tier 1 (Full GB),380,380,0,5.0,85.0,525.0
+pubs_per_sqkm_2016,Tier 1 (Full GB),380,380,0,0.003,0.328,50.0
+pubs_per_10k_pop_2016,Tier 1 (Full GB),380,380,0,0.969,6.206,159.557
+pub_pct_change_2001_2016,Tier 1 (Full GB),380,380,0,-55.556,-21.68,100.0
+small_pub_pct_change_2001_2016,Tier 1 (Full GB),380,380,0,-80.0,-37.5,100.0
+house_price_jun2016,Tier 1 (Full GB),380,332,48,73574.0,196304.5,1348547.0
+house_price_growth_2006_2016,Tier 1 (Full GB),380,332,48,-14.159,22.278,197.716
+pct_white_british_2011,Tier 2 (England),326,326,0,16.7,90.3,97.6
+pct_asian_2011,Tier 2 (England),326,326,0,0.1,2.5,43.5
+pct_black_2011,Tier 2 (England),326,326,0,0.0,0.7,27.2
+avg_household_size_2011,Tier 2 (England),326,326,0,1.639,2.336,2.99
+pct_one_person_hh_2011,Tier 2 (England),326,326,0,22.4,29.1,56.4
+pct_english_only_2011,Tier 2 (England),326,326,0,20.1,66.25,77.5
+pct_british_only_2011,Tier 2 (England),326,326,0,10.1,15.9,41.6
+pct_uk_passport_2011,Tier 2 (England),326,326,0,59.5,77.0,86.2
+pct_irish_passport_2011,Tier 2 (England),326,326,0,0.1,0.5,3.4
+pct_other_eu_passport_2011,Tier 2 (England),326,326,0,0.4,2.1,19.9
+pct_no_passport_2011,Tier 2 (England),326,326,0,3.2,17.4,28.9
+pct_private_school_2016,Tier 2 (England),326,326,0,0.0,6.29,89.384
+pct_russell_group_2015,Tier 2 (England),326,324,2,1.0,11.0,33.0
+pct_oxbridge_2015,Tier 2 (England),326,219,107,0.0,1.0,7.0
+pct_top3rd_he_2015,Tier 2 (England),326,324,2,2.0,17.0,46.0
+pct_any_he_2015,Tier 2 (England),326,324,2,28.0,46.0,68.0
+drug_misuse_rate_2013_15,Tier 2 (England),326,189,137,1.1,4.4,18.6

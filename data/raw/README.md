@@ -1,7 +1,16 @@
 # Raw Data Inventory & Team Alignment Protocol
 
-All raw data files in `data/raw/` are excluded from Git via `.gitignore` (only this `README.md` is tracked).
-Download scripts: `src/fetch_tier1_raw.py` and `src/fetch_tier2_raw.py`.
+All raw data files in `data/raw/` remain untouched and are excluded from Git via `.gitignore` (only this `README.md` is tracked).
+- **Download scripts:** `src/fetch_tier1_raw.py` and `src/fetch_tier2_raw.py`
+- **Unified merge pipeline:** `uv run python src/build_master_datasets.py`
+
+## Canonical Master Datasets (`data/processed/`)
+Built reproducibly from **BFN (2017) + CK + SH + Member 3** with all duplicates/exact collinearities removed, **0 NaNs**, and **strict full column rank**:
+1. `data/processed/master_gb_complete.csv` — **378 GB LADs × 86 cols** (`70` modeling features, 11 regions; excludes tiny outliers City of London & Isles of Scilly) — Tier 1 Full-GB modeling.
+2. `data/processed/master_england_complete.csv` — **324 England LADs × 123 cols** (`107` modeling features, 9 regions) — Tier 1 + Tier 2 England deep-dive (DfE schools/HE, ethnicity, household size, national identity, passports incl. Dual-EU, 7 IMD 2015 domains, 8 headline crime rates, marriage & religion).
+3. `data/processed/master_regions_level2.csv` — **11 GB Macro-Regions × 27 cols** (`0` NaNs) — Level-2 regional predictors (2015 GE shares, turnout diff, relative prices, exports/capita, EU exporters %, and per-capita regional budgets) for Part 2 Hierarchical/Multilevel models.
+4. `data/processed/master_subsamples_extra.csv` — **380 LADs × 18 cols** — Partial-coverage extras (`BREXITINDEXNARROW`, `TotalImpactFLWAAYR`, `TREATED_WITHIN_62_DAYS`, smoking, tourism, drug misuse) kept out of main matrices.
+5. `data/processed/codebook_master.csv` — Complete 148-variable provenance & summary-stat inventory.
 
 ---
 

@@ -118,32 +118,30 @@ crime_vehicle_offences_per1k_electors,Tier 2 (England),SH (Passports / IMD 2015 
 crime_criminal_damage_and_arson_per1k_electors,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,4.8226,11.0163,28.8336
 crime_drug_offences_per1k_electors,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.5444,2.6373,17.3658
 crime_public_order_offences_per1k_electors,Tier 2 (England),SH (Passports / IMD 2015 / Crime),False,True,0.4984,3.7023,18.3781
-married_pct_2011,Tier 2 (England),Member 3 (Census Marriage & Religion),False,True,24.77,49.63,59.19
-christian_pct_2011,Tier 2 (England),Member 3 (Census Marriage & Religion),False,True,27.08,62.865,80.88
-no_religion_pct_2011,Tier 2 (England),Member 3 (Census Marriage & Religion),False,True,9.54,25.255,42.46
-muslim_pct_2011,Tier 2 (England),Member 3 (Census Marriage & Religion),False,True,0.08,0.915,34.51
-n_lads,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,12.0,33.0,67.0
-region_pop_2016,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,2636848.0,5515953.0,9026297.0
-region_electorate_2016,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,1934341.0,4114015.0,6465404.0
-region_pct_leave_2016,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,38.004,53.654,59.2565
-region_turnout_2016,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,67.2461,71.7118,76.7641
-con_share_ge2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,14.9,34.9,50.8
-lab_share_ge2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,17.7,32.9,46.9
-ld_share_ge2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,5.5,7.1,15.1
-ukip_share_ge2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,1.6,14.7,16.7
-turnout_ge2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,61.8,65.7,71.0
-rel_price_level_2016,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,98.5,98.7,107.0
-pct_exporters_to_eu_2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,18.0,29.7,33.3
-turnout_diff_2016_vs_2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,-3.7539,7.3892,8.2324
-goods_exports_percap_2015,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,2768.6965,3690.0772,4993.3336
-spend_percap_total,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,7624.389,8554.7762,10264.2145
-spend_percap_health,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,1792.5006,2069.9292,2462.2515
-spend_percap_education,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,1134.7087,1284.6172,1499.5633
-spend_percap_social_protection,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,3460.4445,3896.6975,4497.6953
-spend_percap_economic_affairs,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,429.8551,470.3847,993.0246
-spend_percap_housing_community,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,92.0965,116.0198,333.7836
-spend_percap_culture_recreation,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,79.2752,99.6426,234.9807
-spend_percap_public_order,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,327.7035,409.7136,632.1197
-spend_percap_environment,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,107.5726,155.2132,314.1438
-spend_percap_defence,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,0.7401,1.1377,1.2849
-spend_percap_general_public,Level-2 (11 Regions),Member 3 (UK Regions 2015 / Budgets),False,False,92.5219,105.2109,204.4517
+married_pct_2011,Tier 2 (England),EM (Census Marriage & Religion),False,True,24.77,49.63,59.19
+christian_pct_2011,Tier 2 (England),EM (Census Marriage & Religion),False,True,27.08,62.865,80.88
+no_religion_pct_2011,Tier 2 (England),EM (Census Marriage & Religion),False,True,9.54,25.255,42.46
+muslim_pct_2011,Tier 2 (England),EM (Census Marriage & Religion),False,True,0.08,0.915,34.51
+n_lads,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,12.0,33.0,67.0
+region_pop_2016,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,2636848.0,5515953.0,9026297.0
+region_electorate_2016,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,1934341.0,4114015.0,6465404.0
+region_pct_leave_2016,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,38.004,53.654,59.2565
+region_turnout_2016,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,67.2461,71.7118,76.7641
+con_share_ge2015,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,14.9,34.9,50.8
+lab_share_ge2015,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,17.7,32.9,46.9
+ld_share_ge2015,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,5.5,7.1,15.1
+ukip_share_ge2015,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,1.6,14.7,16.7
+turnout_ge2015,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,61.8,65.7,71.0
+pct_exporters_to_eu_2015,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,18.0,29.7,33.3
+goods_exports_percap_2015,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,2768.6965,3690.0772,4993.3336
+spend_percap_total,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,7624.389,8554.7762,10264.2145
+spend_percap_health,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,1792.5006,2069.9292,2462.2515
+spend_percap_education,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,1134.7087,1284.6172,1499.5633
+spend_percap_social_protection,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,3460.4445,3896.6975,4497.6953
+spend_percap_economic_affairs,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,429.8551,470.3847,993.0246
+spend_percap_housing_community,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,92.0965,116.0198,333.7836
+spend_percap_culture_recreation,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,79.2752,99.6426,234.9807
+spend_percap_public_order,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,327.7035,409.7136,632.1197
+spend_percap_environment,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,107.5726,155.2132,314.1438
+spend_percap_defence,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,0.7401,1.1377,1.2849
+spend_percap_general_public,Level-2 (11 Regions),EM (UK Regions 2015 / Budgets),False,False,92.5219,105.2109,204.4517

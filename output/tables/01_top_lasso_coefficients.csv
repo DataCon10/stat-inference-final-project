@@ -1,0 +1,39 @@
+Feature,Description,Std_Coef_M1a_LASSO
+noqual_2001_sh,No qualifications share (2001),9.894849859628613
+quall2_2001_sh,Level 2 qualifications (2001),6.300909615747106
+quall2_sh_growth,Level 2 qual growth (2001–11),5.853748492224805
+noqual_sh_growth,No-qual share growth (2001–11),5.846591934793802
+median_hourly_pay2005,Median hourly pay (2005),2.3892522389437527
+quall3_sh_growth,Level 3 qual growth (2001–11),2.252752310585416
+quall3_2001_sh,Level 3 qualifications (2001),1.4096082466600164
+MigrantElsewhereGrowth,Non-EU migrant growth,1.3656785381478753
+InitialEUAccession,EU Accession migrants (2001),-1.1546664853855182
+Ownedshare2001,Home ownership share (2001),1.1021195904186767
+InitialOldEUMember,Old EU15 migrants (2001),1.0890064978430305
+quall4plus_sh_growth,Degree share growth (2001–11),1.026201810721166
+log_Electorate,Log electorate size,-0.8559801522162371
+ind2001_Manufacturing_sh,Manufacturing share (2001),0.8157940245424216
+ind2001_Mining_sh,Mining share (2001),0.7818294725744673
+pensionergrowth20012011,Age 60+ growth (2001–11),0.7379381371731437
+CouncilRented2001,Council rented share (2001),0.7223390982895949
+Total_EconomyEU_dependence,Economy EU dependence (2010),0.6979271169483057
+quall4plus_2001_sh,Degree / Level 4+ share (2001),0.6875603319489815
+InitialElsewhere,Non-EU migrants (2001),-0.5987489631821911
+ind2001_Construction_sh,Construction share (2001),0.540732709703136
+ind2001_Retail_sh,Retail share (2001),0.4825281603558975
+PublicEmployment2014,Public sector emp. share (2014),-0.4823879979237599
+FinanceShareGrowth,Finance growth (2001–11),0.40475532309481493
+CouncilRentedGrowth,Council rented growth (2001–11),0.40064264935148136
+ResidentAge60plusshare,Age 60+ share (2001),0.3648618326456438
+OwnedshareGrowth,Home ownership growth (2001–11),-0.3542572397051706
+ManufacturingShareGrowth,Manufacturing growth (2001–11),0.34616880967077784
+ind2001_HotelRestaurant_sh,Hospitality share (2001),0.15711602020796886
+PublicEmploymentGrowth,Public sector growth (2009–14),0.15102991118362508
+ind2001_Transport_sh,Transport share (2001),0.11012773444539689
+ResidentUnder30share,Age under 30 share (2001),-0.08947522872207243
+median_hourly_pay_growth,Median pay growth (2005–15),0.07961247849972608
+ind2001_Agriculture_sh,Agriculture share (2001),0.05058490073045179
+MigrantOldEUMemberGrowth,Old EU15 migrant growth,-0.03169514556181936
+ind2001_Finance_sh,Finance share (2001),0.007589366914222257
+ResidentAge30to44share,Age 30–44 share (2001),0.0
+MigrantEUAccessionGrowth,EU Accession migrant growth,-0.0

@@ -1,3 +1,7 @@
+% ==============================================================================
+% 1. Empirical Brexit & Political Economy Literature
+% ==============================================================================
+
 @article{becker2017brexit,
   author  = {Becker, Sascha O. and Fetzer, Thiemo and Novy, Dennis},
   title   = {Who voted for {Brexit}? {A} comprehensive district-level analysis},
@@ -10,19 +14,20 @@
   url     = {https://academic.oup.com/economicpolicy/article/32/92/601/4459491}
 }
 
-@misc{electoralcommission2016,
-  author       = {{UK Electoral Commission}},
-  title        = {{EU} Referendum Results Data (23 June 2016)},
-  year         = {2016},
-  howpublished = {\url{https://www.electoralcommission.org.uk/}}
+@article{goodwin2016brexit,
+  author  = {Goodwin, Matthew J. and Heath, Oliver},
+  title   = {The 2016 Referendum, {Brexit} and the Left Behind: {An} Aggregate-level Analysis of the Result},
+  journal = {The Political Quarterly},
+  volume  = {87},
+  number  = {3},
+  pages   = {323--332},
+  year    = {2016},
+  doi     = {10.1111/1467-923X.12285}
 }
 
-@misc{ons2011census,
-  author       = {{Office for National Statistics} and {National Records of Scotland}},
-  title        = {2001 and 2011 {UK} Census, Annual Survey of Hours and Earnings ({ASHE}), and Annual Population Survey ({APS}) via {NOMIS}},
-  year         = {2016},
-  howpublished = {\url{https://www.nomisweb.co.uk/}}
-}
+% ==============================================================================
+% 2. Statistical Methodology References (Part 1 & Part 2)
+% ==============================================================================
 
 @article{papke1996fractional,
   author  = {Papke, Leslie E. and Wooldridge, Jeffrey M.},
@@ -35,6 +40,17 @@
   doi     = {10.1002/(SICI)1099-1255(199611)11:6<619::AID-JAE418>3.0.CO;2-1}
 }
 
+@article{hoerl1970ridge,
+  author  = {Hoerl, Arthur E. and Kennard, Robert W.},
+  title   = {Ridge Regression: Biased Estimation for Nonorthogonal Problems},
+  journal = {Technometrics},
+  volume  = {12},
+  number  = {1},
+  pages   = {55--67},
+  year    = {1970},
+  doi     = {10.1080/00401706.1970.10488634}
+}
+
 @article{tibshirani1996lasso,
   author  = {Tibshirani, Robert},
   title   = {Regression shrinkage and selection via the lasso},
@@ -42,5 +58,145 @@
   volume  = {58},
   number  = {1},
   pages   = {267--288},
-  year    = {1996}
+  year    = {1996},
+  doi     = {10.1111/j.2517-6161.1996.tb02080.x}
+}
+
+@incollection{zellner1986gprior,
+  author    = {Zellner, Arnold},
+  title     = {On Assessing Prior Distributions and {Bayesian} Regression Analysis with $g$-Prior Distributions},
+  booktitle = {Bayesian Inference and Decision Techniques: Essays in Honor of {Bruno de Finetti}},
+  editor    = {Goel, Prem K. and Zellner, Arnold},
+  publisher = {North-Holland},
+  address   = {Amsterdam},
+  pages     = {233--243},
+  year      = {1986}
+}
+
+@article{madigan1995bayesian,
+  author  = {Madigan, David and York, Jeremy},
+  title   = {{Bayesian} Graphical Models for Discrete Data},
+  journal = {International Statistical Review},
+  volume  = {63},
+  number  = {2},
+  pages   = {215--232},
+  year    = {1995},
+  doi     = {10.2307/1403615}
+}
+
+@article{barbieri2004optimal,
+  author  = {Barbieri, Maria Maddalena and Berger, James O.},
+  title   = {Optimal predictive model selection},
+  journal = {The Annals of Statistics},
+  volume  = {32},
+  number  = {3},
+  pages   = {870--897},
+  year    = {2004},
+  doi     = {10.1214/009053604000000238}
+}
+
+@article{scott2010bayes,
+  author  = {Scott, James G. and Berger, James O.},
+  title   = {{Bayes} and empirical-{Bayes} multiplicity adjustment in the variable-selection problem},
+  journal = {The Annals of Statistics},
+  volume  = {38},
+  number  = {5},
+  pages   = {2587--2619},
+  year    = {2010},
+  doi     = {10.1214/10-AOS792}
+}
+
+% ==============================================================================
+% 3. Official UK Data Sources (Baseline, Tier 1, Tier 2 & Level-2 Regions)
+% ==============================================================================
+
+@misc{electoralcommission2016,
+  author       = {{UK Electoral Commission}},
+  title        = {{EU} Referendum Results Data (23 June 2016), Local Authority District Official Counts},
+  year         = {2016},
+  howpublished = {\url{https://www.electoralcommission.org.uk/}}
+}
+
+@misc{ons2011census,
+  author       = {{Office for National Statistics} and {National Records of Scotland}},
+  title        = {2001 and 2011 {UK} Censuses (Education, Industry, Housing, Migration, Ethnicity {KS201EW}, National Identity {KS202EW}, Passports Held {KS205EW}, Household Size {QS406EW}, Marriage and Religion), Annual Survey of Hours and Earnings ({ASHE}), and Annual Population Survey ({APS}, {NM\_17\_5}) via {NOMIS}},
+  year         = {2016},
+  howpublished = {\url{https://www.nomisweb.co.uk/}}
+}
+
+@misc{ons2017mid2016pop,
+  author       = {{Office for National Statistics}},
+  title        = {Estimates of the Population for the {UK}, {England} and {Wales}, {Scotland} and {Northern Ireland}: Mid-2016 ({MYE2}, {MYE3}, {MYE5}, {MYE6})},
+  year         = {2017},
+  howpublished = {\url{https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland}}
+}
+
+@misc{ons2019pubs,
+  author       = {{Office for National Statistics}},
+  title        = {Public Houses and Bars by Size, Local Authorities of the {UK}: 2001 to 2019 ({IDBR})},
+  year         = {2019},
+  howpublished = {\url{https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/publichousesandbarsbysizelocalauthoritiesoftheuk2001to2019}}
+}
+
+@misc{landregistry2016ukhpi,
+  author       = {{HM Land Registry}},
+  title        = {{UK} House Price Index ({UK HPI}): Average Prices by Local Authority (2006--2016)},
+  year         = {2016},
+  howpublished = {\url{https://www.gov.uk/government/collections/uk-house-price-index-reports}}
+}
+
+@misc{ons2016regionalgdp,
+  author       = {{Office for National Statistics}},
+  title        = {Regional Economic Activity by Gross Domestic Product ({GDP}), Subsidies on Products, and Life Expectancy at Birth by {UK} Local Authority (2010--2015)},
+  year         = {2016},
+  howpublished = {\url{https://www.ons.gov.uk/}}
+}
+
+@misc{dfe2016schools,
+  author       = {{Department for Education}},
+  title        = {Schools, Pupils and Their Characteristics: January 2016 ({SFR 20/2016}, Local Authority Table 7b)},
+  year         = {2016},
+  howpublished = {\url{https://www.gov.uk/government/statistics/schools-pupils-and-their-characteristics-january-2016}}
+}
+
+@misc{dfe2016ks5,
+  author       = {{Department for Education}},
+  title        = {Destinations of {KS4} and {KS5} Pupils: 2014/15 Cohort (Local Authority Table {LA13}: {Russell Group}, Top-Third {HE}, and Any {HE} Progression)},
+  year         = {2016},
+  howpublished = {\url{https://www.gov.uk/government/statistics/destinations-of-ks4-and-ks5-pupils-2015-revised}}
+}
+
+@misc{dclg2015imd,
+  author       = {{Department for Communities and Local Government}},
+  title        = {The {English} Indices of Deprivation 2015 ({IMD 2015}): Local Authority District Domain Average Scores},
+  year         = {2015},
+  howpublished = {\url{https://www.gov.uk/government/statistics/english-indices-of-deprivation-2015}}
+}
+
+@misc{homeoffice2016crime,
+  author       = {{Home Office}},
+  title        = {Police Recorded Crime and Outcomes Open Data Tables by Community Safety Partnership / Local Authority (Pre-June 2016)},
+  year         = {2016},
+  howpublished = {\url{https://www.gov.uk/government/statistics/police-recorded-crime-open-data-tables}}
+}
+
+@misc{electoralcommission2015ge,
+  author       = {{UK Electoral Commission} and {House of Commons Library}},
+  title        = {2015 {UK} General Election Results by Macro-Region (Party Vote Shares and Turnout)},
+  year         = {2015},
+  howpublished = {\url{https://www.electoralcommission.org.uk/}}
+}
+
+@misc{hmrc2015rts,
+  author       = {{HM Revenue \& Customs}},
+  title        = {{UK} Regional Trade in Goods Statistics (2015): Goods Exports per Capita and {EU} Exporter Share},
+  year         = {2015},
+  howpublished = {\url{https://www.uktradeinfo.com/trade-data/regional/}}
+}
+
+@misc{hmtreasury2015pesa,
+  author       = {{HM Treasury}},
+  title        = {Public Expenditure Statistical Analyses ({PESA}) 2015: Identifiable Public Expenditure by Country and Region by Function (2014/15)},
+  year         = {2015},
+  howpublished = {\url{https://www.gov.uk/government/statistics/public-expenditure-statistical-analyses-2015}}
 }
